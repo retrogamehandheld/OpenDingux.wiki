@@ -18,3 +18,10 @@ You're thinking RetroFW. OpenDingux doesn't use IPKs, though much of the same so
 * The [Bittboy PocketGo 2](https://github.com/retrogamehandheld/PocketGo2/wiki)
 * The GKD350h (predicted, not confirmed). 
 * Several others
+
+# How can I manage packages on my OpenDingux machine?
+
+There are actually several ways to do this:<br>
+1. Simply move files between /media/data/apps and your external SD card
+2. Use the [GCW Zero manager](https://github.com/retrogamehandheld/OpenDingux/blob/master/Utilities/GCW%20Zero%20Manager.zip) software on your PC (someone really needs to change the name to OpenDingux Manager)
+3. Follow the instructions on the [Connecting from your PC](https://github.com/retrogamehandheld/OpenDingux/wiki/Connecting-from-your-PC) page
