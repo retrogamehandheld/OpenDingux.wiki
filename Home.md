@@ -1,4 +1,11 @@
-Welcome to the OpenDingux wiki!
+ _________________________
+< Welcome to OpenDingux ! >
+ -------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
 
 # What is OpenDingux?
 
