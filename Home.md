@@ -13,17 +13,18 @@ OpenDingux is a Linux-based embedded operating system for MIPS processors, desig
 
 # What packages does OpenDingux use?
 
-OpenDingux uses the OPK package format, which is a compressed file containing software which is mounted to the system, making installed software difficult to break through accidental deletions. Any OPK file stored in /media/data/apps will automatically "install" itself. Removing the file from that directory "uninstalls" the program. Note that files in /media/data/apps can't gerally be overwritten in-place. 
+OpenDingux uses the OPK package format, which is a compressed file containing software which is mounted to the system, making installed software difficult to break through accidental deletions. Any OPK file stored in /media/data/apps will automatically "install" itself. Removing the file from that directory "uninstalls" the program. Note that files in /media/data/apps can't generally be overwritten in-place. 
 
 # What about IPKs?
 
 You're thinking RetroFW. OpenDingux doesn't use IPKs, though much of the same software for RetroFW is also re-packaged as OPKs for OpenDingux. 
 
-# What hardware runs OpenDingux?
+# What hardware can run OpenDingux?
 * The [GCW Zero](http://www.gcw-zero.com/), now discontinued.
 * The [Anbernic RG-350](https://github.com/retrogamehandheld/RG-350/wiki)
 * The [Bittboy PocketGo 2](https://github.com/retrogamehandheld/PocketGo2/wiki)
-* The GKD350h (predicted, not confirmed). 
+* The [RetroMini](https://www.retromini.com/)
+* The GKD350h (suspected, not confirmed). 
 * Several others
 
 # How can I manage packages on my OpenDingux machine?
