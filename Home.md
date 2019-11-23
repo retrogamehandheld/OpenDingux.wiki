@@ -11,6 +11,10 @@
 
 OpenDingux is a Linux-based embedded operating system for MIPS processors, designed primarily for portable game consoles. it's designed to have low latency and minimal overhead for very high responsiveness. 
 
+# How is it different from Cent/Ubuntu/Gentoo/MyFavDistro?
+
+OpenDingux has been sharply pared down to use minimal resources and have minimal latency. There's only a single runlevel, effectively runlevel 1. Only a single user-facing program runs at a time, either the user interface (by default Gmenu2x) or the currently running application. Desktop package formats are not supported. The entire root filesystems is mounted read-only except for /media/data, where app packages are placed, and /media/local, where home is located.  App packages are actually miniature read-only filesystem images which are mounted as-is and run.  There are even more changes beyond this, but this is what is visible to most experienced Linux users. 
+
 # What packages does OpenDingux use?
 
 OpenDingux uses the OPK package format, which is a compressed file containing software which is mounted to the system, making installed software difficult to break through accidental deletions. Any OPK file stored in /media/data/apps will automatically "install" itself. Removing the file from that directory "uninstalls" the program. Note that files in /media/data/apps can't generally be overwritten in-place. 
