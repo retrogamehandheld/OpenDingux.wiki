@@ -28,8 +28,7 @@ You're thinking RetroFW. OpenDingux doesn't use IPKs, though much of the same so
 * The [Anbernic RG-350](https://github.com/retrogamehandheld/RG-350/wiki)
 * The [Bittboy PocketGo 2](https://github.com/retrogamehandheld/PocketGo2/wiki)
 * The [RetroMini](https://www.retromini.com/)
-* The GKD350h (suspected, not confirmed). 
-* Several others
+* The GKD350h
 
 # How can I manage packages on my OpenDingux machine?
 
