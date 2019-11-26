@@ -1,6 +1,6 @@
 This page is a guide on how to connect your OpenDingux device to a Windows PC and what you may be able to do with such a connection. This is meant primarily for power users, and specifically those with some knowledge/experience in linux, or at least a desire to learn it, but newer users may also benefit from messing with this. 
 
-1. First thing: you need to set up an appropriate network driver ( [RG350](https://github.com/retrogamehandheld/RG-350/blob/master/drivers/windows/RG350-signed_driver.zip) ) in Windows. Extract the ZIP file, right click on the .inf files, and select "Install." Don't mind any errors about unsigned drivers.
+1. First thing: you need to set up an appropriate network driver ( [here](https://github.com/retrogamehandheld/RG-350/blob/master/drivers/windows/RG350-signed_driver.zip) ) in Windows. Extract the ZIP file, right click on the .inf files, and select "Install." Don't mind any errors about unsigned drivers.
 
 2. On your PC, you may also want to download your favorite SSH and/or SFTP client if you haven't already. I generally recommend [BitVise SSH](https://www.bitvise.com/ssh-client-download), [WinSCP](https://winscp.net/eng/download.php) or [FileZilla](https://filezilla-project.org/download.php?type=client)
 
