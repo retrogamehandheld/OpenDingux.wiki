@@ -18,6 +18,6 @@ This is the default launcher, and will always be installed. You can always swtic
 This is a clone of GMenuNX for the RetroFW series of firmwares, which itself was a clone of GMenu2X. Initially it looks failiar/similar to GMenu2X but offrs features like ROM previews anbd the ability to deit desktop shortcuts that wouldn't normally be editable in OpenDingux. 
 
 ## SimpleMenu
-## Maintained by FGL82
+### Maintained by FGL82
 
 ## EmulationStation
