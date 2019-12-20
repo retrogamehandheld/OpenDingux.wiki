@@ -22,3 +22,4 @@
 | REminiscence  |       | ~/home/.REminiscence/data |
 | shadow-warior |       | ~/home/.jfsw |
 | SDL Quake 2   |       | ~/home/data/Quake2/baseq2 |
+| FCEUX  |       | ~/home/.fceux
