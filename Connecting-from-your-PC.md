@@ -4,7 +4,7 @@ A guide for connecting from Mac or Linux can be found on the [Connect from Mac o
 
 1. First thing: you need to set up an appropriate network driver ( [here](https://github.com/retrogamehandheld/RG-350/blob/master/drivers/windows/RG350-signed_driver.zip) ) ( might not be needed in Windows 10). Extract the ZIP file, right click on the .inf files, and select "Install." Don't mind any errors about unsigned drivers.
 
-2. On your PC, you may also want to download your favorite SSH and/or SFTP client if you haven't already. I generally recommend [BitVise SSH](https://www.bitvise.com/ssh-client-download), [WinSCP](https://winscp.net/eng/download.php) or [FileZilla](https://filezilla-project.org/download.php?type=client)
+2. On your PC, you may also want to download your favorite SSH and/or SFTP client if you haven't already. I generally recommend [BitVise SSH](https://www.bitvise.com/ssh-client-download) or [WinSCP](https://winscp.net/eng/download.php). I do not recommend FileZilla because it doesn't show the hidden subdirectories of /media/home by default. 
 
 3. On your device, open the Network app in the Settings tab. Note the IP address if listed (it defaults to 10.1.1.2). Since this device doesn't have any WiFi, you can comfortably set this to "Allow logon without password" (unless of course you add WiFI later).
 
