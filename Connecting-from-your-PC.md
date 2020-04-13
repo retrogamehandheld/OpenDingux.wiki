@@ -22,3 +22,6 @@ A guide for connecting from Mac or Linux can be found on the [Connect from Mac o
 | **/media/home** | this is actually a shortcut to /media/data/local/home, but that's fine. This is where all of your configuration directories are stored for each emulator, as well as saves. |
 | **/media/data/apps** | This is similar to an "Add/Remove Programs" area. To install OPK files, you put them here. To remove them, you take them out of here and put them somewhere else (I generally set aside a directory on my SD card for uninstalled OPKs).|
 
+# Remote Debugging Apps
+
+To debug/view the output of graphical apps over ssh, launch the terminal application to disable graphical mode and run the application from the SSH terminal.
